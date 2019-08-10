@@ -1,2 +1,3 @@
 ### Gameplay
-- [Races]()
+- [Races](races)
+- [Tools](tools)
